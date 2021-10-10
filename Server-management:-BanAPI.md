@@ -5,6 +5,8 @@
 ```JS
 banPlayer(player, [reason])
 ```
+API version: `1`
+
 * Parameter:
 > * player: `Player object` - LXL PlayerAPI's Player object
 > * reason: `String` - Reason of ban, optional
@@ -26,6 +28,8 @@ mc.regPlayerCmd('ban', 'Ban any player', function(player, args){
 ```JS
 banByGametag(gameTag, [reason])
 ```
+API version: `2`
+
 * Parameter:
 > * gameTag: `String` - Player's gametag or XUID
 > * reason: `String` - Reason of ban, optional
@@ -47,6 +51,8 @@ mc.regPlayerCmd('ban', 'Ban any player', function(player, args){
 ```JS
 unbanPlayer(player)
 ```
+API version: `1`
+
 * Parameter:
 > * player: `Player object` - LXL PlayerAPI's Player object
 ##### Example:
@@ -66,6 +72,8 @@ mc.regPlayerCmd('unban', 'Unban any player', function(player, args){
 ```JS
 unbanByGametag(gameTag)
 ```
+API version: `1`
+
 * Parameter:
 > * gameTag: `String` - Player's gametag or XUID
 ##### Example:
