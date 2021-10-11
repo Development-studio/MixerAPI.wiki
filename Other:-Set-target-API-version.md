@@ -1,4 +1,4 @@
-### Get script's target API version
+### Set script's target API version
 
 ```JS
 targetApiVersion(apiVer)
