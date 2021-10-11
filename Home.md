@@ -4,4 +4,4 @@ You can find documentation for MixerAPI here
 * ### [BanAPI](https://github.com/Development-studio/MixerAPI/wiki/Server-management:-BanAPI) - ban/unban players
 
 ## Other APIs
-* ### [Target API version](https://github.com/Development-studio/MixerAPI/wiki/Other:-Get-target-API-version) - Choose API version for your script
+* ### [Target API version](https://github.com/Development-studio/MixerAPI/wiki/Other:-Set-target-API-version) - Choose API version for your script
