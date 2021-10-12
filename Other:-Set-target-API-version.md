@@ -1,6 +1,8 @@
 ### Set script's target API version
 MixerAPI is designed to provide backwards compatibility for scripts. It means that you can use older API version with newest versions of scripts without rewriting these scripts
 
+Latest API version is now `1.0.0`
+
 ```JS
 TargetVersion.set(apiVerMaj, apiVerMin, apiVerRev)
 ```
