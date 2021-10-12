@@ -10,7 +10,7 @@ API version: `1.0.0`
 ```JS
 const api = require('./MixerAPI.js')
 
-mc.regPlayerCmd('getXP', 'Get player's XP level', function(player, args){
+mc.regPlayerCmd('getXP', 'Get player\'s XP level', function(player, args){
   let gameTag = args[0]
   let playerObject = mc.getPlayer(gameTag)
   api.ExperienceAPI.get(playerObject)
@@ -30,7 +30,7 @@ API version: `1.0.0`
 ```JS
 const api = require('./MixerAPI.js')
 
-mc.regPlayerCmd('setXP', 'Change player's XP level', function(player, args){
+mc.regPlayerCmd('setXP', 'Change player\'s XP level', function(player, args){
   let gameTag = args[0]
   let playerObject = mc.getPlayer(gameTag)
   api.ExperienceAPI.set(playerObject, args[1])
@@ -50,7 +50,7 @@ API version: `1.0.0`
 ```JS
 const api = require('./MixerAPI.js')
 
-mc.regPlayerCmd('addXP', 'Change player's XP level', function(player, args){
+mc.regPlayerCmd('addXP', 'Change player\'s XP level', function(player, args){
   let gameTag = args[0]
   let playerObject = mc.getPlayer(gameTag)
   api.ExperienceAPI.add(playerObject, args[1])
@@ -70,7 +70,7 @@ API version: `1.0.0`
 ```JS
 const api = require('./MixerAPI.js')
 
-mc.regPlayerCmd('reduceXP', 'Change player's XP level', function(player, args){
+mc.regPlayerCmd('reduceXP', 'Change player\'s XP level', function(player, args){
   let gameTag = args[0]
   let playerObject = mc.getPlayer(gameTag)
   api.ExperienceAPI.reduce(playerObject, args[1])
