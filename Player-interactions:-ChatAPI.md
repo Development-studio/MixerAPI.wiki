@@ -78,6 +78,6 @@ const api = require('./MixerAPI.js')
 
 mc.regPlayerCmd('unmute', 'Unmute any player', function(player, args){
   let gameTag = args[0] //You can use XUID as well
-  api.ChatAPI.unmuteByGametag(gametag)
+  api.ChatAPI.unmuteByGametag(gameTag)
 })
 ```
