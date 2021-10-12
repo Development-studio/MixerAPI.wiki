@@ -36,7 +36,7 @@ const api = require('./MixerAPI.js')
 
 mc.regPlayerCmd('mute', 'Mute any player', function(player, args){
   let gameTag = args[0] //You can use XUID as well
-  api.BanAPI.banByGametag(gameTag)
+  api.BanAPI.muteByGametag(gameTag)
 })
 ```
 ---
