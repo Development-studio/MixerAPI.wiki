@@ -3,9 +3,9 @@
 #### Ban player using Player object
 
 ```JS
-banPlayer(player, [reason])
+BanAPI.banByObject(player, [reason])
 ```
-API version: `1`
+API version: `1.0.0`
 
 * Parameter:
 > * player: `Player object` - LXL PlayerAPI's Player object
@@ -18,7 +18,7 @@ mc.regPlayerCmd('ban', 'Ban any player', function(player, args){
   let gameTag = args[0] //You can use XUID as well
   let reason = args[1] //Optional, if == null, won't display ban reason for banned player
   let playerObject = mc.getPlayer(gameTag)
-  api.banPlayer(playerObject, reason)
+  api.BanAPI.banByObject(playerObject, reason)
 })
 ```
 ---
@@ -26,9 +26,9 @@ mc.regPlayerCmd('ban', 'Ban any player', function(player, args){
 #### Ban player using GameTag or XUID
 
 ```JS
-banByGametag(gameTag, [reason])
+BanAPI.banByGametag(gameTag, [reason])
 ```
-API version: `2`
+API version: `1.0.0`
 
 * Parameter:
 > * gameTag: `String` - Player's gametag or XUID
@@ -40,7 +40,7 @@ const api = require('./MixerAPI.js')
 mc.regPlayerCmd('ban', 'Ban any player', function(player, args){
   let gameTag = args[0] //You can use XUID as well
   let reason = args[1] //Optional, if == null, won't display ban reason for banned player
-  api.banByGametag(gameTag, reason)
+  api.BanAPI.banByGametag(gameTag, [reason])
 })
 ```
 ---
@@ -49,9 +49,9 @@ mc.regPlayerCmd('ban', 'Ban any player', function(player, args){
 #### Unban player using Player object
 
 ```JS
-unbanPlayer(player)
+BanAPI.unbanByObject(player)
 ```
-API version: `1`
+API version: `1.0.0`
 
 * Parameter:
 > * player: `Player object` - LXL PlayerAPI's Player object
@@ -62,7 +62,7 @@ const api = require('./MixerAPI.js')
 mc.regPlayerCmd('unban', 'Unban any player', function(player, args){
   let gameTag = args[0] //You can use XUID as well
   let playerObject = mc.getPlayer(gameTag)
-  api.unbanPlayer(playerObject)
+  api.BanAPI.unbanByObject(playerObject)
 })
 ```
 ---
@@ -70,9 +70,9 @@ mc.regPlayerCmd('unban', 'Unban any player', function(player, args){
 #### Unban player using GameTag or XUID
 
 ```JS
-unbanByGametag(gameTag)
+BanAPI.unbanByGametag(gameTag)
 ```
-API version: `1`
+API version: `1.0.0`
 
 * Parameter:
 > * gameTag: `String` - Player's gametag or XUID
@@ -82,6 +82,6 @@ const api = require('./MixerAPI.js')
 
 mc.regPlayerCmd('unban', 'Unban any player', function(player, args){
   let gameTag = args[0] //You can use XUID as well
-  api.unbanByGametag(gameTag)
+  api.BanAPI.unbanByGametag(gameTag)
 })
 ```
